@@ -215,4 +215,3 @@ async function rs(f){if(!f)return;try{D=Object.assign(def(),JSON.parse(await f.t
  let sv;try{sv=sessionStorage.getItem('v')}catch(e){}if(!sv){D.visits[R]=(D.visits[R]||0)+1;try{sessionStorage.setItem('v','1')}catch(e){}save()}
  render();addEventListener('hashchange',()=>{V=location.hash==='#loja'?'loja':'inicio';render();scrollTo(0,0)})})();
 </script></body></html>
-
